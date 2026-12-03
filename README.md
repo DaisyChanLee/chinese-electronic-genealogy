@@ -7,7 +7,7 @@
 ## 安装到 Cursor
 
 ```powershell
-git clone https://github.com/<你的用户名>/chinese-electronic-genealogy.git "$env:USERPROFILE\.cursor\skills\chinese-electronic-genealogy"
+git clone https://github.com/DaisyChanLee/chinese-electronic-genealogy.git "$env:USERPROFILE\.cursor\skills\chinese-electronic-genealogy"
 ```
 
 或复制本仓库到项目里的 `.cursor/skills/chinese-electronic-genealogy/`。
