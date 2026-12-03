@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "endpoint": "",
+  "apiKey": "",
+  "model": "",
+  "rewriteThenLocal": true
+}
